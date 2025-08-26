@@ -1,0 +1,3 @@
+from student_dashboard import student_dashboard
+
+student_dashboard(student_id=1)
